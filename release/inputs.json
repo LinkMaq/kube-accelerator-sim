@@ -1,6 +1,6 @@
 {
   "schemaVersion": "v1alpha1",
-  "productVersion": "0.7.6",
+  "productVersion": "0.8.0",
   "publicSurfaces": {
     "cliBehavior": "v1",
     "scenarioTransport": "v1alpha1",
@@ -10,7 +10,7 @@
     "compatibilityMatrix": "2026-07-30",
     "controllerImage": "v1",
     "telemetry": "v1alpha5",
-    "chart": "0.7.6"
+    "chart": "0.8.0"
   },
   "goVersion": "1.26.0",
   "kubernetesDependencies": "0.36.3",

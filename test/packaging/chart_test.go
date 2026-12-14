@@ -16,7 +16,7 @@ import (
 )
 
 const (
-	productVersion = "0.7.6"
+	productVersion = "0.8.0"
 	chartPath      = "../../charts/kasim-runtime"
 )
 

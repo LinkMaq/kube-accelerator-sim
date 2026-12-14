@@ -179,7 +179,7 @@ func TestReleaseInputsDeclareExplicitPublicSurfaceVersions(t *testing.T) {
 		`"compatibilityMatrix": "2026-07-30"`,
 		`"controllerImage": "v1"`,
 		`"telemetry": "v1alpha5"`,
-		`"chart": "0.7.6"`,
+		`"chart": "0.8.0"`,
 		`"telemetryCatalog"`,
 		`"revision": "2026-11-23.3"`,
 		`"sha256": "83ace78871d43d55c59e2dc64f1a3e8669f4eb5d68a66c28b239711b04a8fafe"`,
